@@ -1,0 +1,1461 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UVCEGYPT - من نحن | عن الشركة | About Us</title>
+    <meta name="description" content="UVCEGYPT - شركة متخصصة في حلول التعقيم بالأشعة فوق البنفسجية للتطبيقات الصناعية والتجارية">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tajawal', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary-color: #667eea;
+            --secondary-color: #764ba2;
+            --accent-color: #ffd700;
+            --text-color: #333;
+            --light-bg: #f9f9f9;
+            --dark-bg: #1a1a2e;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --shadow-hover: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--text-color);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: rgba(255, 255, 255, 0.98);
+            padding: 15px 0;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #eee;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-img {
+            height: 60px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .logo-text {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--primary-color);
+            text-decoration: none;
+            display: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .nav-menu a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 600;
+            padding: 8px 0;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-menu a:hover, .nav-menu a.active {
+            color: var(--primary-color);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .nav-menu a:hover::after, .nav-menu a.active::after {
+            transform: scaleX(1);
+        }
+
+        .lang-switcher {
+            display: flex;
+            gap: 10px;
+            background: #f5f5f5;
+            padding: 5px;
+            border-radius: 30px;
+            margin-left: 20px;
+        }
+
+        .lang-btn {
+            background: none;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            color: #777;
+        }
+
+        .lang-btn.active {
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            font-weight: 700;
+            box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+        }
+
+        .contact-bar {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin-left: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 15px;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .contact-item i {
+            font-size: 18px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), url('https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 140px 20px 100px;
+            text-align: center;
+            margin-bottom: 70px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(102, 126, 234, 0.25), transparent 60%);
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 58px;
+            margin-bottom: 20px;
+            font-weight: 800;
+            text-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 32px;
+            margin-top: 15px;
+            color: var(--accent-color);
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin: 25px auto 40px;
+            max-width: 850px;
+            line-height: 1.8;
+            opacity: 0.95;
+        }
+
+        .hero-logo {
+            max-width: 300px;
+            height: auto;
+            margin: 30px auto 0;
+            filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.4));
+            border-radius: 10px;
+        }
+
+        /* Section Styles */
+        .section {
+            background: white;
+            padding: 90px 20px;
+            margin-bottom: 70px;
+            border-radius: 25px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 46px;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-weight: 800;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            border-radius: 3px;
+        }
+
+        .section-title p {
+            color: #666;
+            font-size: 20px;
+            margin-top: 25px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 400;
+            line-height: 1.7;
+        }
+
+        /* About Content */
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--light-bg);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            border-left: 5px solid var(--primary-color);
+        }
+
+        .about-content p {
+            font-size: 18px;
+            line-height: 1.9;
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        /* Vision & Mission */
+        .vision-mission-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .vision-card, .mission-card {
+            background: var(--light-bg);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: all 0.4s ease;
+            border: 2px solid #e8e8e8;
+        }
+
+        .vision-card:hover, .mission-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-color);
+        }
+
+        .vision-card {
+            border-left-color: var(--primary-color);
+        }
+
+        .mission-card {
+            border-left-color: var(--secondary-color);
+        }
+
+        .vision-icon, .mission-icon {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 40px;
+            color: white;
+            font-weight: 800;
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .mission-icon {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+        }
+
+        .vision-card h3, .mission-card h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+            font-weight: 800;
+        }
+
+        .mission-card h3 {
+            color: var(--secondary-color);
+        }
+
+        .vision-card p, .mission-card p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* Approach Section */
+        .approach-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .step-card {
+            background: white;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            position: relative;
+            border: 2px solid #f0f0f0;
+            transition: all 0.3s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-color);
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px;
+            color: white;
+            font-weight: 800;
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .step-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .step-card p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* What We Offer */
+        .offer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .offer-card {
+            background: var(--light-bg);
+            padding: 35px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+            transition: all 0.3s ease;
+            border: 2px solid #e8e8e8;
+        }
+
+        .offer-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-color);
+        }
+
+        .offer-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 36px;
+            color: white;
+            font-weight: 800;
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .offer-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .offer-card p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* Quality & Safety */
+        .quality-card {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 50px;
+            border-radius: 25px;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .quality-card h3 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            font-weight: 800;
+        }
+
+        .quality-card p {
+            font-size: 18px;
+            line-height: 1.9;
+            opacity: 0.95;
+            margin-bottom: 20px;
+        }
+
+        .safety-icon {
+            font-size: 60px;
+            margin-bottom: 30px;
+            color: var(--accent-color);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+            padding: 110px 20px;
+            text-align: center;
+            color: white;
+            border-radius: 30px;
+            margin: 90px 0;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 70% 30%, rgba(255, 215, 0, 0.15), transparent 60%);
+        }
+
+        .cta-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-section h2 {
+            font-size: 52px;
+            margin-bottom: 25px;
+            font-weight: 800;
+            line-height: 1.3;
+        }
+
+        .cta-section p {
+            font-size: 26px;
+            margin-bottom: 50px;
+            max-width: 850px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 400;
+            line-height: 1.7;
+            opacity: 0.95;
+        }
+
+        .contact-info-section {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .contact-item-large {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .contact-item-large i {
+            font-size: 32px;
+            color: var(--accent-color);
+            background: rgba(255, 215, 0, 0.2);
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent-color);
+            color: var(--primary-color);
+            padding: 20px 60px;
+            text-decoration: none;
+            border-radius: 55px;
+            font-size: 24px;
+            font-weight: 800;
+            margin: 15px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 3px solid var(--accent-color);
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.5);
+            min-width: 280px;
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--accent-color);
+            transform: translateY(-6px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(255, 215, 0, 0.7);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.15);
+            color: white;
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.25);
+            color: var(--accent-color);
+            border-color: var(--accent-color);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-bg);
+            color: white;
+            padding: 90px 20px 50px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 50px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-column h3 {
+            font-size: 28px;
+            margin-bottom: 35px;
+            color: var(--accent-color);
+            font-weight: 800;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            border-radius: 2px;
+        }
+
+        .footer-column p {
+            margin-bottom: 18px;
+            color: #bbb;
+            font-size: 17px;
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        .footer-logo {
+            height: 70px;
+            margin-bottom: 25px;
+            filter: brightness(0) invert(1);
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 16px;
+        }
+
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: block;
+            padding: 6px 0;
+            position: relative;
+            padding-right: 25px;
+        }
+
+        .footer-links a::before {
+            content: '→';
+            position: absolute;
+            right: 0;
+            color: var(--accent-color);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-color);
+            transform: translateX(5px);
+        }
+
+        .footer-links a:hover::before {
+            opacity: 1;
+        }
+
+        .footer-contact p {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 18px;
+            color: #bbb;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .footer-contact i {
+            color: var(--accent-color);
+            font-size: 20px;
+            min-width: 20px;
+        }
+
+        .footer-contact a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .footer-contact a:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 50px;
+            margin-top: 50px;
+            border-top: 1px solid #333;
+            color: #777;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.7;
+        }
+
+        .copyright a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 700;
+            transition: color 0.3s ease;
+        }
+
+        .copyright a:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+
+        /* Language Content Toggle */
+        .lang-content {
+            display: none;
+        }
+
+        .lang-content.active {
+            display: block;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1100px) {
+            .hero h1 {
+                font-size: 48px;
+            }
+            .hero-subtitle {
+                font-size: 28px;
+            }
+            .hero p {
+                font-size: 20px;
+            }
+            .section-title h2 {
+                font-size: 40px;
+            }
+            .vision-card, .mission-card {
+                padding: 35px;
+            }
+            .cta-section h2 {
+                font-size: 44px;
+            }
+            .cta-section p {
+                font-size: 22px;
+            }
+            .btn {
+                padding: 18px 50px;
+                font-size: 22px;
+                min-width: 250px;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .header-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .nav-menu {
+                gap: 15px;
+            }
+            .contact-bar {
+                margin-left: 0;
+                justify-content: center;
+                width: 100%;
+            }
+            .hero {
+                padding: 110px 20px 80px;
+            }
+            .hero h1 {
+                font-size: 42px;
+            }
+            .hero-subtitle {
+                font-size: 24px;
+            }
+            .hero-logo {
+                max-width: 250px;
+            }
+            .section {
+                padding: 70px 20px;
+                margin-bottom: 60px;
+            }
+            .section-title h2 {
+                font-size: 36px;
+            }
+            .vision-mission-grid,
+            .approach-steps,
+            .offer-grid {
+                grid-template-columns: 1fr;
+            }
+            .cta-section {
+                padding: 90px 20px;
+                margin: 70px 0;
+            }
+            .cta-section h2 {
+                font-size: 38px;
+            }
+            .cta-section p {
+                font-size: 20px;
+            }
+            .contact-info-section {
+                flex-direction: column;
+                gap: 25px;
+            }
+            .btn {
+                width: 100%;
+                max-width: 380px;
+                padding: 18px 40px;
+                font-size: 22px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .logo-img {
+                height: 50px;
+            }
+            .nav-menu {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .lang-switcher {
+                margin-left: 0;
+                width: 100%;
+                justify-content: center;
+            }
+            .hero {
+                padding: 90px 20px 70px;
+            }
+            .hero h1 {
+                font-size: 36px;
+            }
+            .hero-subtitle {
+                font-size: 22px;
+            }
+            .hero p {
+                font-size: 18px;
+                margin: 20px auto 35px;
+            }
+            .hero-logo {
+                max-width: 220px;
+            }
+            .section {
+                padding: 60px 20px;
+            }
+            .section-title h2 {
+                font-size: 32px;
+            }
+            .section-title p {
+                font-size: 18px;
+            }
+            .about-content {
+                padding: 30px 20px;
+            }
+            .about-content p {
+                font-size: 16px;
+            }
+            .vision-card, .mission-card {
+                padding: 30px 20px;
+            }
+            .vision-card h3, .mission-card h3 {
+                font-size: 24px;
+            }
+            .step-card {
+                padding: 30px 20px;
+            }
+            .step-card h3 {
+                font-size: 20px;
+            }
+            .offer-card {
+                padding: 30px 20px;
+            }
+            .offer-card h3 {
+                font-size: 20px;
+            }
+            .quality-card {
+                padding: 40px 20px;
+            }
+            .quality-card h3 {
+                font-size: 28px;
+            }
+            .quality-card p {
+                font-size: 16px;
+            }
+            .cta-section {
+                padding: 70px 20px;
+                margin: 60px 0;
+            }
+            .cta-section h2 {
+                font-size: 34px;
+            }
+            .cta-section p {
+                font-size: 19px;
+                margin-bottom: 40px;
+            }
+            .contact-item-large {
+                font-size: 20px;
+            }
+            .contact-item-large i {
+                width: 60px;
+                height: 60px;
+                font-size: 28px;
+            }
+            .btn {
+                padding: 16px 35px;
+                font-size: 20px;
+            }
+            .footer-column h3 {
+                font-size: 24px;
+            }
+            .footer-column p {
+                font-size: 16px;
+            }
+            .footer-links a {
+                font-size: 16px;
+            }
+            .copyright {
+                font-size: 15px;
+                padding-top: 40px;
+                margin-top: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-container">
+                <div class="logo-wrapper">
+                    <img src="logo.png" alt="UVCEGYPT Logo" class="logo-img">
+                    <a href="index.html" class="logo-text">UVCEGYPT</a>
+                </div>
+                
+                <nav class="nav-menu">
+                    <a href="index.html">الرئيسية</a>
+                    <a href="products.html">المنتجات</a>
+                    <a href="applications.html">التطبيقات</a>
+                    <a href="about.html" class="active">من نحن</a>
+                    <a href="technical-support.html">الدعم الفني</a>
+                </nav>
+                
+                <div class="lang-switcher">
+                    <button class="lang-btn active" onclick="switchLanguage('ar')">🇦🇪 عربي</button>
+                    <button class="lang-btn" onclick="switchLanguage('en')">🇬🇧 English</button>
+                </div>
+                
+                <div class="contact-bar">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201118000555">01118000555</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201115554920">01115554920</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="lang-content active" id="hero-title-ar">من نحن</h1>
+                <h1 class="lang-content" id="hero-title-en">About Us</h1>
+                
+                <div class="lang-content active" id="hero-subtitle-ar">
+                    <p class="hero-subtitle">UVCEGYPT</p>
+                </div>
+                <div class="lang-content" id="hero-subtitle-en">
+                    <p class="hero-subtitle">UVCEGYPT</p>
+                </div>
+                
+                <div class="lang-content active" id="hero-desc-ar">
+                    <p>UVCEGYPT شركة متخصصة في حلول التعقيم بالأشعة فوق البنفسجية UV-C للتطبيقات الصناعية والتجارية. نعمل على توفير أنظمة ومكونات UV-C مع دعم فني يركّز على فهم التطبيق ومتطلبات التشغيل قبل اختيار الحل المناسب.</p>
+                    <p>نعتمد في عملنا على منهج تقني يضع الأداء، الاعتمادية، وسلامة التشغيل في المقام الأول، بما يتوافق مع احتياجات السوق المصري والأسواق العربية.</p>
+                </div>
+                <div class="lang-content" id="hero-desc-en">
+                    <p>UVCEGYPT is a specialized provider of UV-C disinfection solutions for industrial and commercial applications. We supply UV-C systems and components supported by technical expertise focused on understanding application requirements before selecting suitable solutions.</p>
+                    <p>Our approach prioritizes performance, reliability, and safe operation in line with the needs of the Egyptian and regional markets.</p>
+                </div>
+                
+                <img src="logo.png" alt="UVCEGYPT Logo" class="hero-logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="lang-content active" id="intro-title-ar">مقدمة الصفحة</h2>
+                <h2 class="lang-content" id="intro-title-en">Page Introduction</h2>
+            </div>
+            
+            <div class="lang-content active" id="intro-content-ar">
+                <div class="about-content">
+                    <p>UVCEGYPT شركة متخصصة في حلول التعقيم بالأشعة فوق البنفسجية UV-C للتطبيقات الصناعية والتجارية. نعمل على توفير أنظمة ومكونات UV-C مع دعم فني يركّز على فهم التطبيق ومتطلبات التشغيل قبل اختيار الحل المناسب.</p>
+                    <p>نعتمد في عملنا على منهج تقني يضع الأداء، الاعتمادية، وسلامة التشغيل في المقام الأول، بما يتوافق مع احتياجات السوق المصري والأسواق العربية.</p>
+                </div>
+            </div>
+            
+            <div class="lang-content" id="intro-content-en">
+                <div class="about-content">
+                    <p>UVCEGYPT is a specialized provider of UV-C disinfection solutions for industrial and commercial applications. We supply UV-C systems and components supported by technical expertise focused on understanding application requirements before selecting suitable solutions.</p>
+                    <p>Our approach prioritizes performance, reliability, and safe operation in line with the needs of the Egyptian and regional markets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="lang-content active" id="vm-title-ar">رؤيتنا ورسالتنا</h2>
+                <h2 class="lang-content" id="vm-title-en">Our Vision & Mission</h2>
+            </div>
+            
+            <div class="vision-mission-grid">
+                <!-- Vision -->
+                <div class="vision-card">
+                    <div class="lang-content active" id="vision-ar">
+                        <div class="vision-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>رؤيتنا</h3>
+                        <p>أن نكون مرجعًا تقنيًا موثوقًا لحلول التعقيم بالأشعة فوق البنفسجية UV-C في السوق المصري والعربي.</p>
+                    </div>
+                    <div class="lang-content" id="vision-en">
+                        <div class="vision-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Our Vision</h3>
+                        <p>To be a trusted technical reference for UV-C disinfection solutions in the Egyptian and regional markets.</p>
+                    </div>
+                </div>
+                
+                <!-- Mission -->
+                <div class="mission-card">
+                    <div class="lang-content active" id="mission-ar">
+                        <div class="mission-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>رسالتنا</h3>
+                        <p>تقديم حلول UV-C مبنية على الفهم الفني للتطبيق، وليس على البيع فقط، مع دعم مستمر يساعد عملاءنا على التشغيل الآمن والمستقر لأنظمتهم.</p>
+                    </div>
+                    <div class="lang-content" id="mission-en">
+                        <div class="mission-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Our Mission</h3>
+                        <p>To deliver UV-C solutions based on technical understanding of applications rather than sales-driven approaches, supported by ongoing technical assistance to ensure safe and reliable operation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Approach -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="lang-content active" id="approach-title-ar">منهج العمل</h2>
+                <h2 class="lang-content" id="approach-title-en">Our Approach</h2>
+            </div>
+            
+            <div class="lang-content active" id="approach-desc-ar">
+                <div class="about-content">
+                    <p>نعتمد على خطوات واضحة عند التعامل مع أي مشروع:</p>
+                </div>
+            </div>
+            
+            <div class="lang-content" id="approach-desc-en">
+                <div class="about-content">
+                    <p>We follow a structured approach for every project:</p>
+                </div>
+            </div>
+            
+            <div class="approach-steps">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="lang-content active" id="step1-ar">
+                        <h3>فهم التطبيق</h3>
+                        <p>فهم التطبيق وظروف التشغيل</p>
+                    </div>
+                    <div class="lang-content" id="step1-en">
+                        <h3>Understanding</h3>
+                        <p>Understanding the application and operating conditions</p>
+                    </div>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="lang-content active" id="step2-ar">
+                        <h3>تحليل المتطلبات</h3>
+                        <p>تحليل المتطلبات الفنية</p>
+                    </div>
+                    <div class="lang-content" id="step2-en">
+                        <h3>Analysis</h3>
+                        <p>Analyzing technical requirements</p>
+                    </div>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="lang-content active" id="step3-ar">
+                        <h3>اقتراح الحل</h3>
+                        <p>اقتراح الحل الأنسب من حيث الأداء والاعتمادية</p>
+                    </div>
+                    <div class="lang-content" id="step3-en">
+                        <h3>Solution</h3>
+                        <p>Recommending suitable solutions based on performance and reliability</p>
+                    </div>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="lang-content active" id="step4-ar">
+                        <h3>الدعم الفني</h3>
+                        <p>تقديم دعم فني أثناء التشغيل والصيانة</p>
+                    </div>
+                    <div class="lang-content" id="step4-en">
+                        <h3>Support</h3>
+                        <p>Providing technical support during operation and maintenance</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lang-content active" id="approach-conclusion-ar">
+                <div class="about-content" style="margin-top: 40px;">
+                    <p>هذا الأسلوب يضمن حلولًا عملية وقابلة للتطبيق على أرض الواقع.</p>
+                </div>
+            </div>
+            
+            <div class="lang-content" id="approach-conclusion-en">
+                <div class="about-content" style="margin-top: 40px;">
+                    <p>This ensures practical and sustainable solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Offer -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="lang-content active" id="offer-title-ar">ماذا نقدّم</h2>
+                <h2 class="lang-content" id="offer-title-en">What We Offer</h2>
+            </div>
+            
+            <div class="offer-grid">
+                <div class="offer-card">
+                    <div class="offer-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <div class="lang-content active" id="offer1-ar">
+                        <h3>أنظمة تعقيم</h3>
+                        <p>أنظمة تعقيم UV-C للمياه والهواء</p>
+                    </div>
+                    <div class="lang-content" id="offer1-en">
+                        <h3>Disinfection Systems</h3>
+                        <p>UV-C disinfection systems for water and air</p>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="lang-content active" id="offer2-ar">
+                        <h3>مكونات صناعية</h3>
+                        <p>مكونات UV-C للتطبيقات الصناعية</p>
+                    </div>
+                    <div class="lang-content" id="offer2-en">
+                        <h3>Industrial Components</h3>
+                        <p>UV-C components for industrial applications</p>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="lang-content active" id="offer3-ar">
+                        <h3>دعم فني</h3>
+                        <p>دعم فني في اختيار وتشغيل الأنظمة</p>
+                    </div>
+                    <div class="lang-content" id="offer3-en">
+                        <h3>Technical Support</h3>
+                        <p>Technical support for system selection and operation</p>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="lang-content active" id="offer4-ar">
+                        <h3>حلول محلية</h3>
+                        <p>حلول متوافقة مع ظروف التشغيل المحلية</p>
+                    </div>
+                    <div class="lang-content" id="offer4-en">
+                        <h3>Local Solutions</h3>
+                        <p>Solutions adapted to local operating conditions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality & Safety -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="lang-content active" id="quality-title-ar">الالتزام بالجودة والسلامة</h2>
+                <h2 class="lang-content" id="quality-title-en">Quality & Safety</h2>
+            </div>
+            
+            <div class="lang-content active" id="quality-content-ar">
+                <div class="quality-card">
+                    <div class="safety-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>الجودة والسلامة</h3>
+                    <p>نلتزم بتقديم حلول تعتمد على ممارسات تشغيل آمنة ومعايير فنية معترف بها، مع التأكيد على أن أنظمة UV-C يجب أن يتم تصميمها وتشغيلها بطريقة تمنع أي تعرّض مباشر للأشعة.</p>
+                </div>
+            </div>
+            
+            <div class="lang-content" id="quality-content-en">
+                <div class="quality-card">
+                    <div class="safety-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Quality & Safety</h3>
+                    <p>We are committed to delivering solutions based on recognized technical standards and safe operating practices, ensuring UV-C systems are designed and operated to prevent direct exposure to ultraviolet radiation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="lang-content active" id="cta-title-ar">
+                    <h2>هل ترغب في معرفة المزيد عن كيفية عملنا أو مناقشة تطبيقك؟</h2>
+                </div>
+                <div class="lang-content" id="cta-title-en">
+                    <h2>Would you like to learn more about our approach or discuss your application?</h2>
+                </div>
+                
+                <div class="lang-content active" id="cta-desc-ar">
+                    <p>يسعدنا التواصل معك وتقديم الدعم الفني اللازم.</p>
+                </div>
+                <div class="lang-content" id="cta-desc-en">
+                    <p>We are happy to support you with technical guidance.</p>
+                </div>
+                
+                <div class="contact-info-section">
+                    <div class="contact-item-large">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:uvc@uvcegypt.com" style="color: white; text-decoration: none; font-weight: 700;">uvc@uvcegypt.com</a>
+                    </div>
+                    <div class="contact-item-large">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201118000555" style="color: white; text-decoration: none; font-weight: 700;">01118000555</a>
+                    </div>
+                    <div class="contact-item-large">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201115554920" style="color: white; text-decoration: none; font-weight: 700;">01115554920</a>
+                    </div>
+                </div>
+                
+                <a href="#contact" class="btn">اتصل بنا الآن</a>
+                <a href="technical-support.html" class="btn btn-secondary">الدعم الفني</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <img src="logo.png" alt="UVCEGYPT Logo" class="footer-logo">
+                    <p>UVCEGYPT شركة متخصصة في حلول التعقيم بالأشعة فوق البنفسجية للتطبيقات الصناعية والتجارية مع دعم فني متخصص.</p>
+                    <p>نقدم حلول متكاملة تلبي احتياجات السوق المصري والعربي.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="products.html">المنتجات</a></li>
+                        <li><a href="applications.html">التطبيقات</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="technical-support.html">الدعم الفني</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>معلومات الاتصال</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 19 شارع اسماعيل الفلكي، من شارع رمسيس، غمره، الظاهر، القاهرة، مصر</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+201118000555">01118000555</a></p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+201115554920">01115554920</a></p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:uvc@uvcegypt.com">uvc@uvcegypt.com</a></p>
+                        <p><i class="fas fa-globe"></i> <a href="https://uvcegypt.com" target="_blank">uvcegypt.com</a></p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>ساعات العمل</h3>
+                    <p>الأحد إلى الخميس: 9:00 ص - 5:00 م</p>
+                    <p>الجمعة: 9:00 ص - 2:00 م</p>
+                    <p>السبت: إجازة</p>
+                    <p style="margin-top: 20px; color: #999; font-size: 15px;">
+                        للدعم الفني العاجل:<br>
+                        <strong style="color: var(--accent-color); font-size: 18px;">واتساب: 01118000555 / 01115554920</strong>
+                    </p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 UVCEGYPT. جميع الحقوق محفوظة | <a href="index.html">uvcegypt.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Language Switching Function
+        function switchLanguage(lang) {
+            // Remove active class from all language buttons
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Add active class to clicked button
+            event.target.classList.add('active');
+            
+            // Hide all Arabic content
+            document.querySelectorAll('.lang-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Show content for selected language
+            document.querySelectorAll(`.lang-content[id$="-${lang}"]`).forEach(content => {
+                content.classList.add('active');
+            });
+            
+            // Update document direction
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = 'en';
+            }
+        }
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.15)';
+                header.style.background = 'rgba(255, 255, 255, 0.99)';
+            } else {
+                header.style.boxShadow = 'var(--shadow)';
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+            }
+        });
+
+        // Initialize Arabic as default language
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set Arabic as default
+            document.querySelectorAll('.lang-content[id$="-ar"]').forEach(content => {
+                content.classList.add('active');
+            });
+            
+            // Set document direction
+            document.documentElement.dir = 'rtl';
+            document.documentElement.lang = 'ar';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UVCEGYPT - حلول التعقيم الصناعي بالأشعة فوق البنفسجية | Industrial UV-C Disinfection Solutions</title>
+    <meta name="description" content="موزع معتمد لحلول التعقيم بالأشعة فوق البنفسجية (UVC) للتطبيقات الصناعية في مصر - أنظمة تعقيم هواء ومياه لأنظمة HVAC ومعالجة المياه الصناعية">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Tajawal', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        :root { --primary-color: #667eea; --secondary-color: #764ba2; --accent-color: #ffd700; --text-color: #333; --light-bg: #f9f9f9; --dark-bg: #1a1a2e; --shadow: 0 4px 6px rgba(0,0,0,0.1); --shadow-hover: 0 10px 25px rgba(102,126,234,0.3); }
+        body { background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%); color: var(--text-color); line-height: 1.7; overflow-x: hidden; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 20px; }
+        header { background: rgba(255,255,255,0.98); padding: 15px 0; box-shadow: var(--shadow); position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid #eee; }
+        .header-container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+        .logo-wrapper { display: flex; align-items: center; gap: 15px; }
+        .logo-img { height: 60px; width: auto; object-fit: contain; }
+        .nav-menu { display: flex; gap: 25px; align-items: center; flex-wrap: wrap; }
+        .nav-menu a { color: var(--text-color); text-decoration: none; font-size: 17px; font-weight: 600; padding: 8px 0; position: relative; transition: color 0.3s ease; }
+        .nav-menu a:hover, .nav-menu a.active { color: var(--primary-color); }
+        .nav-menu a::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--primary-color), var(--secondary-color)); transform: scaleX(0); transition: transform 0.3s ease; }
+        .nav-menu a:hover::after, .nav-menu a.active::after { transform: scaleX(1); }
+        .lang-switcher { display: flex; gap: 10px; background: #f5f5f5; padding: 5px; border-radius: 30px; margin-left: 20px; }
+        .lang-btn { background: none; border: none; padding: 8px 16px; border-radius: 25px; cursor: pointer; font-weight: 600; font-size: 16px; transition: all 0.3s ease; color: #777; }
+        .lang-btn.active { background: linear-gradient(90deg, var(--primary-color), var(--secondary-color)); color: white; font-weight: 700; box-shadow: 0 3px 10px rgba(102,126,234,0.3); }
+        .contact-bar { display: flex; align-items: center; gap: 25px; margin-left: 20px; }
+        .contact-item { display: flex; align-items: center; gap: 8px; font-size: 15px; color: var(--primary-color); font-weight: 600; }
+        .contact-item i { font-size: 18px; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=1920&q=80'); background-size: cover; background-position: center; color: white; padding: 140px 20px 100px; text-align: center; margin-bottom: 70px; position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at 30% 50%, rgba(102,126,234,0.25), transparent 60%); }
+        .hero-content { max-width: 900px; margin: 0 auto; position: relative; z-index: 2; }
+        .hero h1 { font-size: 58px; margin-bottom: 20px; font-weight: 800; text-shadow: 0 3px 6px rgba(0,0,0,0.3); line-height: 1.2; }
+        .hero-subtitle { font-size: 28px; margin-bottom: 35px; color: var(--accent-color); font-weight: 700; letter-spacing: 1px; }
+        .hero-desc { font-size: 22px; margin-bottom: 45px; line-height: 1.8; max-width: 950px; margin-left: auto; margin-right: auto; opacity: 0.95; }
+        .cta-buttons { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 30px; }
+        .btn { display: inline-block; background: var(--accent-color); color: var(--primary-color); padding: 20px 45px; text-decoration: none; border-radius: 50px; font-size: 20px; font-weight: 700; margin: 10px; transition: all 0.4s ease; border: 3px solid var(--accent-color); box-shadow: 0 8px 25px rgba(255,215,0,0.6); min-width: 240px; text-align: center; }
+        .btn:hover { transform: translateY(-5px); box-shadow: 0 15px 35px rgba(255,215,0,0.8); }
+        .btn-secondary { background: transparent; color: white; border-color: white; }
+        .btn-secondary:hover { background: rgba(255,255,255,0.15); }
+        .section { background: white; padding: 90px 20px; }
+        .section-title { text-align: center; font-size: 48px; color: var(--primary-color); margin-bottom: 25px; font-weight: 800; position: relative; padding-bottom: 20px; }
+        .section-title::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 100px; height: 4px; background: linear-gradient(90deg, var(--primary-color), var(--secondary-color)); border-radius: 2px; }
+        .section-subtitle { text-align: center; font-size: 24px; color: #666; margin-bottom: 60px; max-width: 800px; margin-left: auto; margin-right: auto; }
+        .about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px; margin-top: 50px; }
+        .about-card { background: var(--light-bg); padding: 45px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); transition: all 0.4s ease; position: relative; overflow: hidden; border-top: 5px solid var(--primary-color); }
+        .about-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-hover); }
+        .about-card h3 { font-size: 28px; margin-bottom: 25px; color: var(--primary-color); display: flex; align-items: center; gap: 15px; }
+        .about-card h3 i { font-size: 32px; color: var(--accent-color); }
+        .about-card p { font-size: 19px; line-height: 2.0; color: #444; margin-bottom: 20px; }
+        .sectors-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 50px; }
+        .sector-card { background: white; padding: 40px 30px; border-radius: 20px; text-align: center; box-shadow: 0 8px 25px rgba(0,0,0,0.08); transition: all 0.4s ease; border: 2px solid #f0f0f0; }
+        .sector-card:hover { transform: scale(1.05); box-shadow: 0 15px 40px rgba(102,126,234,0.25); border-color: var(--primary-color); }
+        .sector-card i { font-size: 50px; color: var(--primary-color); margin-bottom: 25px; }
+        .sector-card h3 { font-size: 26px; margin-bottom: 20px; color: var(--primary-color); font-weight: 700; }
+        .sector-card p { font-size: 18px; color: #555; line-height: 1.8; }
+        .technology-section { background: linear-gradient(135deg, #f8f9ff 0%, #f0f3ff 100%); }
+        .tech-features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px; margin-top: 50px; }
+        .tech-feature { background: white; padding: 40px; border-radius: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.07); text-align: center; transition: all 0.4s ease; }
+        .tech-feature:hover { transform: translateY(-8px); box-shadow: 0 15px 45px rgba(118, 75, 162, 0.2); }
+        .tech-feature i { font-size: 45px; color: var(--secondary-color); margin-bottom: 25px; }
+        .tech-feature h3 { font-size: 26px; margin-bottom: 20px; color: var(--secondary-color); font-weight: 700; }
+        .tech-feature p { font-size: 19px; color: #444; line-height: 1.9; }
+        .solutions-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; margin-top: 50px; }
+        .solution-card { background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%); color: white; padding: 45px; border-radius: 25px; box-shadow: 0 12px 35px rgba(0,0,0,0.15); position: relative; overflow: hidden; text-align: center; }
+        .solution-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 8px; background: var(--accent-color); }
+        .solution-card i { font-size: 50px; margin-bottom: 25px; color: var(--accent-color); }
+        .solution-card h3 { font-size: 30px; margin-bottom: 20px; font-weight: 700; }
+        .solution-card p { font-size: 19px; line-height: 1.9; opacity: 0.95; margin-bottom: 25px; }
+        .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 35px; margin-top: 50px; }
+        .why-card { text-align: center; padding: 35px 25px; background: var(--light-bg); border-radius: 20px; transition: all 0.4s ease; }
+        .why-card:hover { background: white; transform: translateY(-6px); box-shadow: 0 12px 30px rgba(0,0,0,0.12); }
+        .why-card i { font-size: 42px; color: var(--primary-color); margin-bottom: 25px; }
+        .why-card h3 { font-size: 26px; margin-bottom: 20px; color: var(--primary-color); font-weight: 700; }
+        .why-card p { font-size: 18px; color: #555; line-height: 1.8; }
+        .safety-section { background: linear-gradient(135deg, var(--dark-bg) 0%, #0f0f1a 100%); color: white; padding: 90px 20px; border-radius: 30px; margin: 80px 0; position: relative; overflow: hidden; }
+        .safety-section::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: linear-gradient(90deg, var(--accent-color), #ff6b6b, var(--accent-color)); }
+        .safety-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px; margin-top: 50px; }
+        .safety-item { background: rgba(30,30,50,0.7); padding: 35px; border-radius: 20px; border-left: 4px solid var(--accent-color); }
+        .safety-item h3 { font-size: 24px; margin-bottom: 20px; color: var(--accent-color); display: flex; align-items: center; gap: 15px; }
+        .safety-item h3 i { font-size: 28px; }
+        .safety-item p { font-size: 18px; line-height: 1.9; opacity: 0.9; }
+        .final-cta { background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%); padding: 100px 20px; text-align: center; color: white; border-radius: 35px; margin: 100px 0; position: relative; overflow: hidden; box-shadow: 0 25px 60px rgba(0,0,0,0.3); }
+        .final-cta::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at 70% 30%, rgba(255, 215, 0, 0.15), transparent 65%); }
+        .final-cta h2 { font-size: 52px; margin-bottom: 30px; font-weight: 800; line-height: 1.3; text-shadow: 0 3px 6px rgba(0,0,0,0.3); }
+        .final-cta p { font-size: 24px; margin-bottom: 50px; max-width: 900px; margin-left: auto; margin-right: auto; font-weight: 400; line-height: 1.75; opacity: 0.97; }
+        .contact-info { display: flex; justify-content: center; gap: 40px; margin: 40px 0; flex-wrap: wrap; }
+        .contact-item-large { display: flex; flex-direction: column; align-items: center; gap: 15px; font-size: 22px; font-weight: 700; min-width: 220px; }
+        .contact-item-large i { font-size: 42px; color: var(--accent-color); background: rgba(255,215,0,0.2); width: 90px; height: 90px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(255,215,0,0.4); }
+        footer { background: var(--dark-bg); color: white; padding: 90px 20px 60px; text-align: center; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 55px; max-width: 1400px; margin: 0 auto 70px; }
+        .footer-column h3 { font-size: 30px; margin-bottom: 38px; color: var(--accent-color); font-weight: 800; position: relative; padding-bottom: 18px; }
+        .footer-column h3::after { content: ''; position: absolute; bottom: 0; left: 0; width: 65px; height: 4px; background: linear-gradient(90deg, var(--primary-color), var(--secondary-color)); border-radius: 2px; }
+        .footer-column p { margin-bottom: 22px; color: #ccc; font-size: 18px; line-height: 1.85; font-weight: 400; }
+        .footer-logo { height: 75px; margin-bottom: 28px; filter: brightness(0) invert(1); }
+        .footer-links { list-style: none; padding: 0; }
+        .footer-links li { margin-bottom: 20px; }
+        .footer-links a { color: #ddd; text-decoration: none; font-size: 18px; font-weight: 500; transition: all 0.3s ease; display: block; padding: 7px 0; }
+        .footer-links a:hover { color: var(--accent-color); transform: translateX(6px); }
+        .footer-contact p { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 22px; color: #ccc; font-size: 18px; line-height: 1.85; }
+        .footer-contact i { color: var(--accent-color); font-size: 21px; min-width: 21px; margin-top: 3px; }
+        .footer-contact a { color: var(--accent-color); text-decoration: none; font-weight: 600; transition: color 0.3s ease; }
+        .footer-contact a:hover { color: var(--primary-color); text-decoration: underline; }
+        .copyright { text-align: center; padding-top: 55px; margin-top: 55px; border-top: 1px solid #3a3a4e; color: #999; font-size: 17px; font-weight: 500; line-height: 1.8; }
+        .lang-content { display: none; }
+        .lang-content.active { display: block; animation: fadeIn 0.65s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+        @media (max-width: 900px) {
+            .hero h1 { font-size: 46px; }
+            .hero-subtitle { font-size: 24px; }
+            .hero-desc { font-size: 20px; }
+            .section-title { font-size: 40px; }
+            .btn { font-size: 18px; padding: 16px 35px; min-width: 200px; }
+            .contact-info { flex-direction: column; align-items: center; }
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 38px; }
+            .hero-subtitle { font-size: 22px; }
+            .hero-desc { font-size: 18px; }
+            .section-title { font-size: 34px; }
+            .btn { font-size: 17px; padding: 14px 30px; width: 100%; }
+            .nav-menu { display: none; }
+            .header-container { flex-direction: column; }
+            .contact-bar { margin-left: 0; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-container">
+                <div class="logo-wrapper">
+                    <img src="logo.png" alt="UVCEGYPT Logo" class="logo-img">
+                    <a href="index.html" class="logo-text">UVCE<span>GYPT</span></a>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html" class="active">الرئيسية</a>
+                    <a href="products.html">المنتجات</a>
+                    <a href="applications.html">التطبيقات</a>
+                    <a href="about.html">من نحن</a>
+                    <a href="technical-support.html">الدعم الفني</a>
+                </nav>
+                <div class="lang-switcher">
+                    <button class="lang-btn active" onclick="switchLanguage('ar')">🇦🇪 عربي</button>
+                    <button class="lang-btn" onclick="switchLanguage('en')">🇬🇧 English</button>
+                </div>
+                <div class="contact-bar">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201118000555">01118000555</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201115554920">01115554920</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 id="hero-title-ar" class="lang-content active">حلول التعقيم بالأشعة فوق البنفسجية للتطبيقات الصناعية</h1>
+            <h1 id="hero-title-en" class="lang-content">Industrial UV-C Disinfection Solutions</h1>
+            
+            <div id="hero-subtitle-ar" class="hero-subtitle lang-content active">أنظمة تعقيم هواء ومياه لأنظمة HVAC ومعالجة المياه الصناعية</div>
+            <div id="hero-subtitle-en" class="hero-subtitle lang-content">Air & Water Disinfection Systems for HVAC and Industrial Water Treatment</div>
+            
+            <p id="hero-desc-ar" class="hero-desc lang-content active">نقدّم أنظمة تعقيم بالأشعة فوق البنفسجية (UVC) ولمبات عالية الكفاءة للاستخدام الصناعي، مصممة هندسيًا وفق معايير السلامة المعتمدة للتعقيم الفعّال داخل المنشآت الصناعية والطبية.</p>
+            <p id="hero-desc-en" class="hero-desc lang-content">We provide high-efficiency UV-C disinfection systems and lamps engineered to international safety standards for effective germicidal performance in industrial and medical facilities.</p>
+            
+            <div class="cta-buttons">
+                <a href="#contact" id="btn-consult-ar" class="btn lang-content active">اطلب استشارة فنية</a>
+                <a href="#contact" id="btn-consult-en" class="btn lang-content">Request Technical Consultation</a>
+                <a href="products.html" id="btn-products-ar" class="btn btn-secondary lang-content active">تصفح المنتجات</a>
+                <a href="products.html" id="btn-products-en" class="btn btn-secondary lang-content">Browse Products</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 id="about-title-ar" class="section-title lang-content active">من نحن</h2>
+            <h2 id="about-title-en" class="section-title lang-content">About Us</h2>
+            
+            <p id="about-subtitle-ar" class="section-subtitle lang-content active">UVCEGYPT شركة متخصصة في حلول التعقيم الصناعي بالأشعة فوق البنفسجية، نخدم قطاعات B2B من خلال توفير أنظمة ولمبات UVC متوافقة مع المعايير الأوروبية للجودة والأداء.</p>
+            <p id="about-subtitle-en" class="section-subtitle lang-content">UVCEGYPT is a specialized provider of industrial UV-C disinfection solutions, serving B2B sectors with UV-C systems and lamps manufactured to European quality and performance standards.</p>
+            
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3><i class="fas fa-industry"></i> <span id="about1-title-ar" class="lang-content active">التركيز على القطاع الصناعي</span><span id="about1-title-en" class="lang-content">Industrial Focus</span></h3>
+                    <div id="about1-content-ar" class="lang-content active">
+                        <p>نعمل حصريًا مع العملاء من القطاع الصناعي (B2B) مثل المصانع، المستشفيات، ومحطات معالجة المياه، حيث نوفر حلول تعقيم مصممة خصيصًا للتطبيقات الصناعية عالية المتطلبات.</p>
+                    </div>
+                    <div id="about1-content-en" class="lang-content">
+                        <p>We exclusively serve industrial clients (B2B) including factories, hospitals, and water treatment facilities with disinfection solutions engineered for demanding industrial applications.</p>
+                    </div>
+                </div>
+                
+                <div class="about-card">
+                    <h3><i class="fas fa-globe-europe"></i> <span id="about2-title-ar" class="lang-content active">توريد عالمي بمعايير محلية</span><span id="about2-title-en" class="lang-content">Global Supply, Local Standards</span></h3>
+                    <div id="about2-content-ar" class="lang-content active">
+                        <p>نتعاون مع مصنّعين مختارين من أوروبا لتوريد مكونات UVC عالية الجودة، مع ضمان التوافق الكامل مع أنظمة التعقيم الصناعية. يتم الكشف عن أسماء المصنّعين فقط خلال التواصل التجاري الرسمي.</p>
+                    </div>
+                    <div id="about2-content-en" class="lang-content">
+                        <p>We partner with selected European manufacturers to supply high-quality UV-C components with guaranteed compatibility for industrial disinfection systems. Manufacturer names are disclosed only during official commercial communication.</p>
+                    </div>
+                </div>
+                
+                <div class="about-card">
+                    <h3><i class="fas fa-cogs"></i> <span id="about3-title-ar" class="lang-content active">دعم فني محلي متخصص</span><span id="about3-title-en" class="lang-content">Specialized Local Support</span></h3>
+                    <div id="about3-content-ar" class="lang-content active">
+                        <p>نوفّر دعمًا فنيًا محليًا من خبراء مصريين متخصصين في تطبيقات التعقيم بالأشعة فوق البنفسجية، مع استشارات هندسية مجانية لاختيار الحل الأنسب لكل مشروع صناعي.</p>
+                    </div>
+                    <div id="about3-content-en" class="lang-content">
+                        <p>We provide localized technical support from Egyptian UV-C disinfection specialists, with complimentary engineering consultations to select the optimal solution for each industrial project.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sectors-grid" style="margin-top: 70px;">
+                <div class="sector-card">
+                    <i class="fas fa-factory"></i>
+                    <h3 id="sector1-ar" class="lang-content active">المصانع وخطوط الإنتاج</h3>
+                    <h3 id="sector1-en" class="lang-content">Factories & Production Lines</h3>
+                    <p id="sector1-desc-ar" class="lang-content active">أنظمة تعقيم هواء ومياه متكاملة لحماية خطوط الإنتاج من التلوث الميكروبيولوجي.</p>
+                    <p id="sector1-desc-en" class="lang-content">Integrated air and water disinfection systems to protect production lines from microbiological contamination.</p>
+                </div>
+                
+                <div class="sector-card">
+                    <i class="fas fa-hospital"></i>
+                    <h3 id="sector2-ar" class="lang-content active">المنشآت الطبية</h3>
+                    <h3 id="sector2-en" class="lang-content">Medical Facilities</h3>
+                    <p id="sector2-desc-ar" class="lang-content active">حلول تعقيم معتمدة للهواء ومياه المستشفيات والمراكز الطبية وفق أعلى معايير السلامة.</p>
+                    <p id="sector2-desc-en" class="lang-content">Certified air and water disinfection solutions for hospitals and medical centers meeting the highest safety standards.</p>
+                </div>
+                
+                <div class="sector-card">
+                    <i class="fas fa-tint"></i>
+                    <h3 id="sector3-ar" class="lang-content active">محطات معالجة المياه</h3>
+                    <h3 id="sector3-en" class="lang-content">Water Treatment Plants</h3>
+                    <p id="sector3-desc-ar" class="lang-content active">أنظمة UVC فعّالة لتعقيم المياه الصناعية ومياه العمليات دون استخدام مواد كيميائية.</p>
+                    <p id="sector3-desc-en" class="lang-content">Effective UV-C systems for industrial and process water disinfection without chemical additives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section technology-section">
+        <div class="container">
+            <h2 id="tech-title-ar" class="section-title lang-content active">تقنية التعقيم بالأشعة فوق البنفسجية (UVC)</h2>
+            <h2 id="tech-title-en" class="section-title lang-content">UV-C Disinfection Technology</h2>
+            
+            <p id="tech-subtitle-ar" class="section-subtitle lang-content active">تُستخدم تقنية UVC عالميًا كحل غير كيميائي للتعقيم الصناعي عند دمجها داخل أنظمة مغلقة ومصممة هندسيًا وفق معايير السلامة.</p>
+            <p id="tech-subtitle-en" class="section-subtitle lang-content">UV-C technology is globally recognized as a non-chemical disinfection solution when integrated within enclosed systems engineered to safety standards.</p>
+            
+            <div class="tech-features">
+                <div class="tech-feature">
+                    <i class="fas fa-wind"></i>
+                    <h3 id="tech1-title-ar" class="lang-content active">تعقيم الهواء والماء</h3>
+                    <h3 id="tech1-title-en" class="lang-content">Air & Water Disinfection</h3>
+                    <p id="tech1-desc-ar" class="lang-content active">فعّالة في القضاء على البكتيريا والفيروسات والكائنات الدقيقة في تدفقات الهواء والمياه داخل الأنظمة الصناعية المغلقة.</p>
+                    <p id="tech1-desc-en" class="lang-content">Effective against bacteria, viruses, and microorganisms in air and water streams within enclosed industrial systems.</p>
+                </div>
+                
+                <div class="tech-feature">
+                    <i class="fas fa-flask"></i>
+                    <h3 id="tech2-title-ar" class="lang-content active">بدون مواد كيميائية</h3>
+                    <h3 id="tech2-title-en" class="lang-content">Chemical-Free</h3>
+                    <p id="tech2-desc-ar" class="lang-content active">لا تعتمد على الكلور أو المواد الكيميائية الأخرى، مما يمنع تكوّن المنتجات الثانوية الضارة ويوفر بيئة عمل أكثر أمانًا.</p>
+                    <p id="tech2-desc-en" class="lang-content">No reliance on chlorine or other chemicals, preventing harmful disinfection byproducts and providing a safer working environment.</p>
+                </div>
+                
+                <div class="tech-feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3 id="tech3-title-ar" class="lang-content active">مصممة للسلامة الصناعية</h3>
+                    <h3 id="tech3-title-en" class="lang-content">Engineered for Safety</h3>
+                    <p id="tech3-desc-ar" class="lang-content active">تُركّب الأنظمة داخل وحدات مغلقة أو مجاري هواء/مياه مع حماية من التعرض المباشر للإشعاع، وفق معايير السلامة الدولية.</p>
+                    <p id="tech3-desc-en" class="lang-content">Systems are installed within enclosed units or air/water ducts with protection against direct radiation exposure, following international safety standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 id="solutions-title-ar" class="section-title lang-content active">حلولنا</h2>
+            <h2 id="solutions-title-en" class="section-title lang-content">Our Solutions</h2>
+            
+            <p id="solutions-subtitle-ar" class="section-subtitle lang-content active">نوفّر حلول تعقيم صناعي بالأشعة فوق البنفسجية متوافقة مع المعايير الأوروبية للأداء، مع دعم فني محلي متخصص في مصر.</p>
+            <p id="solutions-subtitle-en" class="section-subtitle lang-content">We provide industrial UV-C disinfection solutions manufactured to European performance standards, with specialized local technical support in Egypt.</p>
+            
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <i class="fas fa-wind"></i>
+                    <h3 id="sol1-title-ar" class="lang-content active">أنظمة تعقيم الهواء</h3>
+                    <h3 id="sol1-title-en" class="lang-content">Air Disinfection Systems</h3>
+                    <p id="sol1-desc-ar" class="lang-content active">وحدات UVC مدمجة في أنظمة التكييف والتهوية (HVAC) ومجاري الهواء لتعقيم الهواء المار عبر المنشآت الصناعية والطبية.</p>
+                    <p id="sol1-desc-en" class="lang-content">UV-C units integrated into HVAC systems and air ducts for disinfection of air circulating through industrial and medical facilities.</p>
+                </div>
+                
+                <div class="solution-card">
+                    <i class="fas fa-tint"></i>
+                    <h3 id="sol2-title-ar" class="lang-content active">أنظمة تعقيم المياه</h3>
+                    <h3 id="sol2-title-en" class="lang-content">Water Disinfection Systems</h3>
+                    <p id="sol2-desc-ar" class="lang-content active">أنظمة UVC لأنابيب المياه الصناعية ومعالجة المياه قبل وبعد التناضح العكسي، مع لمبات عالية الكفاءة متوافقة مع المواصفات الأوروبية.</p>
+                    <p id="sol2-desc-en" class="lang-content">UV-C systems for industrial water lines and pre/post-RO treatment, featuring high-output lamps manufactured to European specifications.</p>
+                </div>
+                
+                <div class="solution-card">
+                    <i class="fas fa-cogs"></i>
+                    <h3 id="sol3-title-ar" class="lang-content active">حلول مخصصة حسب المشروع</h3>
+                    <h3 id="sol3-title-en" class="lang-content">Custom Project Solutions</h3>
+                    <p id="sol3-desc-ar" class="lang-content active">وحدات تعقيم صناعية مصممة خصيصًا حسب متطلبات المشروع، مع دعم هندسي من خبرائنا لضمان التكامل الأمثل مع الأنظمة الحالية.</p>
+                    <p id="sol3-desc-en" class="lang-content">Custom-engineered disinfection units designed to project specifications, with engineering support to ensure optimal integration with existing systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 id="why-title-ar" class="section-title lang-content active">لماذا UVCEGYPT؟</h2>
+            <h2 id="why-title-en" class="section-title lang-content">Why Choose UVCEGYPT?</h2>
+            
+            <div class="why-grid">
+                <div class="why-card">
+                    <i class="fas fa-user-tie"></i>
+                    <h3 id="why1-ar" class="lang-content active">خبرة صناعية</h3>
+                    <h3 id="why1-en" class="lang-content">Industrial Expertise</h3>
+                    <p id="why1-desc-ar" class="lang-content active">سنوات من الخبرة في تطبيقات التعقيم بالأشعة فوق البنفسجية للقطاع الصناعي المصري.</p>
+                    <p id="why1-desc-en" class="lang-content">Years of experience in UV-C disinfection applications for Egypt's industrial sector.</p>
+                </div>
+                
+                <div class="why-card">
+                    <i class="fas fa-truck"></i>
+                    <h3 id="why2-ar" class="lang-content active">توريد محلي فوري</h3>
+                    <h3 id="why2-en" class="lang-content">Local Supply</h3>
+                    <p id="why2-desc-ar" class="lang-content active">مخزون دائم في مصر مع توصيل خلال يوم واحد لجميع المحافظات.</p>
+                    <p id="why2-desc-en" class="lang-content">Permanent stock in Egypt with next-day delivery to all governorates.</p>
+                </div>
+                
+                <div class="why-card">
+                    <i class="fas fa-headset"></i>
+                    <h3 id="why3-ar" class="lang-content active">دعم فني متخصص</h3>
+                    <h3 id="why3-en" class="lang-content">Technical Support</h3>
+                    <p id="why3-desc-ar" class="lang-content active">فريق دعم فني مصري متخصص في حلول التعقيم بالأشعة فوق البنفسجية.</p>
+                    <p id="why3-desc-en" class="lang-content">Egyptian technical support team specialized in UV-C disinfection solutions.</p>
+                </div>
+                
+                <div class="why-card">
+                    <i class="fas fa-file-contract"></i>
+                    <h3 id="why4-ar" class="lang-content active">التزام بالسلامة</h3>
+                    <h3 id="why4-en" class="lang-content">Safety Compliance</h3>
+                    <p id="why4-desc-ar" class="lang-content active">جميع الحلول مصممة للاستخدام الصناعي الآمن وفق معايير السلامة المعتمدة.</p>
+                    <p id="why4-desc-en" class="lang-content">All solutions engineered for safe industrial use according to approved safety standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="safety-section">
+                <h2 id="safety-title-ar" class="section-title lang-content active" style="color: white; margin-bottom: 30px;">السلامة والالتزام</h2>
+                <h2 id="safety-title-en" class="section-title lang-content" style="color: white; margin-bottom: 30px; display: none;">Safety & Compliance</h2>
+                
+                <p id="safety-desc-ar" class="section-subtitle lang-content active" style="color: rgba(255,255,255,0.85); max-width: 900px; margin-bottom: 50px;">جميع منتجاتنا مخصصة حصريًا للاستخدام الصناعي (B2B) داخل أنظمة مغلقة ومصممة هندسيًا. نلتزم بأعلى معايير السلامة لحماية المشغلين والبيئة.</p>
+                <p id="safety-desc-en" class="section-subtitle lang-content" style="color: rgba(255,255,255,0.85); max-width: 900px; margin-bottom: 50px; display: none;">All our products are exclusively designed for industrial (B2B) use within enclosed, engineered systems. We adhere to the highest safety standards to protect operators and the environment.</p>
+                
+                <div class="safety-grid">
+                    <div class="safety-item">
+                        <h3><i class="fas fa-industry"></i> <span id="safe1-ar" class="lang-content active">استخدام صناعي حصري</span><span id="safe1-en" class="lang-content">Industrial Use Only</span></h3>
+                        <p id="safe1-desc-ar" class="lang-content active">جميع أنظمة ولمبات UVC مخصصة للاستخدام داخل المنشآت الصناعية والطبية فقط، ولا تُباع للاستخدام المنزلي أو الاستهلاكي.</p>
+                        <p id="safe1-desc-en" class="lang-content">All UV-C systems and lamps are designed exclusively for use within industrial and medical facilities, not for residential or consumer applications.</p>
+                    </div>
+                    
+                    <div class="safety-item">
+                        <h3><i class="fas fa-lock"></i> <span id="safe2-ar" class="lang-content active">أنظمة مغلقة</span><span id="safe2-en" class="lang-content">Enclosed Systems</span></h3>
+                        <p id="safe2-desc-ar" class="lang-content active">يتم تركيب مصابيح UVC داخل وحدات مغلقة أو مجاري هواء/مياه مع حماية ميكانيكية وكهربائية لمنع التعرض المباشر للإشعاع.</p>
+                        <p id="safe2-desc-en" class="lang-content">UV-C lamps are installed within enclosed units or air/water ducts with mechanical and electrical safeguards to prevent direct radiation exposure.</p>
+                    </div>
+                    
+                    <div class="safety-item">
+                        <h3><i class="fas fa-hard-hat"></i> <span id="safe3-ar" class="lang-content active">تركيب معتمد</span><span id="safe3-en" class="lang-content">Certified Installation</span></h3>
+                        <p id="safe3-desc-ar" class="lang-content active">يجب تركيب الأنظمة بواسطة فنيين مؤهلين وفق إرشادات السلامة الهندسية، مع اختبارات دورية للتأكد من الأداء الآمن.</p>
+                        <p id="safe3-desc-en" class="lang-content">Systems must be installed by qualified technicians following engineering safety guidelines, with periodic testing to ensure safe operation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta" id="contact">
+        <div class="container">
+            <h2 id="cta-title-ar" class="lang-content active">هل تبحث عن حل تعقيم صناعي موثوق بالأشعة فوق البنفسجية؟</h2>
+            <h2 id="cta-title-en" class="lang-content">Looking for a reliable industrial UV-C disinfection solution?</h2>
+            
+            <p id="cta-desc-ar" class="lang-content active">تواصل معنا للحصول على استشارة فنية مجانية أو عرض سعر مخصص لأنظمة تعقيم الهواء أو المياه باستخدام تقنية UVC.</p>
+            <p id="cta-desc-en" class="lang-content">Contact us for a complimentary technical consultation or customized quotation for UV-C air or water disinfection systems.</p>
+            
+            <div class="contact-info">
+                <div class="contact-item-large">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <div id="phone1-label-ar" class="lang-content active">للاستفسارات الفنية</div>
+                        <div id="phone1-label-en" class="lang-content">Technical Inquiries</div>
+                        <a href="tel:+201118000555" style="color: white; text-decoration: none; font-weight: 700; font-size: 24px; margin-top: 8px; display: block;">01118000555</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item-large">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <div id="email-label-ar" class="lang-content active">البريد الإلكتروني</div>
+                        <div id="email-label-en" class="lang-content">Email Address</div>
+                        <a href="mailto:uvc@uvcegypt.com" style="color: white; text-decoration: none; font-weight: 700; font-size: 24px; margin-top: 8px; display: block;">uvc@uvcegypt.com</a>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="technical-support.html" id="support-btn-ar" class="btn lang-content active" style="background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.35); color: white; box-shadow: 0 8px 25px rgba(255,255,255,0.15); margin-top: 20px;">اطلب دعمًا فنيًا الآن</a>
+            <a href="technical-support.html" id="support-btn-en" class="btn lang-content" style="background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.35); color: white; box-shadow: 0 8px 25px rgba(255,255,255,0.15); margin-top: 20px; display: none;">Request Technical Support</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <img src="logo.png" alt="UVCEGYPT Logo" class="footer-logo">
+                    <p id="footer-desc-ar" class="lang-content active">UVCEGYPT - الموزع المعتمد لحلول التعقيم بالأشعة فوق البنفسجية للتطبيقات الصناعية في مصر</p>
+                    <p id="footer-desc-en" class="lang-content">UVCEGYPT - Authorized distributor of industrial UV-C disinfection solutions in Egypt</p>
+                    <p style="margin-top: 15px; color: #aaa; font-size: 15px; line-height: 1.7;">
+                        <span class="lang-content active" id="footer-legal-ar">جميع المنتجات مخصصة للاستخدام الصناعي (B2B) فقط داخل أنظمة مغلقة ومصممة هندسيًا. نتعاون مع مصنّعين أوروبيين مختارين - تُكشف أسماء المصنّعين خلال التواصل التجاري الرسمي فقط.</span>
+                        <span class="lang-content" id="footer-legal-en" style="display: none;">All products are exclusively for industrial (B2B) use within enclosed, engineered systems. We partner with selected European manufacturers - manufacturer names disclosed only during official commercial communication.</span>
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h3 id="footer-links-title-ar" class="lang-content active">روابط سريعة</h3>
+                    <h3 id="footer-links-title-en" class="lang-content">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="lang-content active" id="link-home-ar">الرئيسية</a><a href="index.html" class="lang-content" id="link-home-en" style="display: none;">Home</a></li>
+                        <li><a href="products.html" class="lang-content active" id="link-products-ar">المنتجات</a><a href="products.html" class="lang-content" id="link-products-en" style="display: none;">Products</a></li>
+                        <li><a href="applications.html" class="lang-content active" id="link-apps-ar">التطبيقات</a><a href="applications.html" class="lang-content" id="link-apps-en" style="display: none;">Applications</a></li>
+                        <li><a href="about.html" class="lang-content active" id="link-about-ar">من نحن</a><a href="about.html" class="lang-content" id="link-about-en" style="display: none;">About Us</a></li>
+                        <li><a href="technical-support.html" class="lang-content active" id="link-support-ar">الدعم الفني</a><a href="technical-support.html" class="lang-content" id="link-support-en" style="display: none;">Technical Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 id="footer-contact-title-ar" class="lang-content active">معلومات الاتصال</h3>
+                    <h3 id="footer-contact-title-en" class="lang-content">Contact Information</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> <span id="address-ar" class="lang-content active">19 شارع إسماعيل الفلكي، من شارع رمسيس، غمرة، الظاهر، القاهرة، مصر</span><span id="address-en" class="lang-content" style="display: none;">19 Ismail El Fakky St., off Ramses St., Ghomra, Al Daher, Cairo, Egypt</span></p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+201118000555">01118000555</a></p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+201115554920">01115554920</a></p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:uvc@uvcegypt.com">uvc@uvcegypt.com</a></p>
+                        <p><i class="fas fa-globe"></i> <a href="https://uvcegypt.com" target="_blank">uvcegypt.com</a></p>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3 id="footer-hours-title-ar" class="lang-content active">ساعات العمل</h3>
+                    <h3 id="footer-hours-title-en" class="lang-content">Business Hours</h3>
+                    <p id="hours-sun-thu-ar" class="lang-content active">الأحد إلى الخميس: 9:00 ص - 5:00 م</p>
+                    <p id="hours-sun-thu-en" class="lang-content" style="display: none;">Sunday to Thursday: 9:00 AM - 5:00 PM</p>
+                    <p id="hours-fri-ar" class="lang-content active">الجمعة: 9:00 ص - 2:00 م</p>
+                    <p id="hours-fri-en" class="lang-content" style="display: none;">Friday: 9:00 AM - 2:00 PM</p>
+                    <p id="hours-sat-ar" class="lang-content active">السبت: إجازة</p>
+                    <p id="hours-sat-en" class="lang-content" style="display: none;">Saturday: Closed</p>
+                    <p style="margin-top: 22px; color: #aaa; font-size: 16px;">
+                        <span id="emergency-ar" class="lang-content active">للدعم الفني العاجل:</span>
+                        <span id="emergency-en" class="lang-content" style="display: none;">For urgent technical support:</span><br>
+                        <strong style="color: var(--accent-color); font-size: 19px;">واتساب: 01118000555 / 01115554920</strong>
+                    </p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 UVCEGYPT. جميع الحقوق محفوظة | <a href="index.html" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">uvcegypt.com</a></p>
+                <p style="margin-top: 8px; font-size: 15px; color: #777;">
+                    <span class="lang-content active" id="copyright-legal-ar">جميع المنتجات مخصصة للاستخدام الصناعي (B2B) فقط. لا تتحمل UVCEGYPT مسؤولية الاستخدام غير السليم أو خارج المواصفات الفنية.</span>
+                    <span class="lang-content" id="copyright-legal-en" style="display: none;">All products are exclusively for industrial (B2B) use. UVCEGYPT is not liable for improper use or applications outside technical specifications.</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function switchLanguage(lang) {
+            // تحديث أزرار اللغة
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+
+            // إخفاء كل المحتوى
+            document.querySelectorAll('.lang-content').forEach(content => {
+                content.classList.remove('active');
+                content.style.display = 'none';
+            });
+
+            // إظهار المحتوى المطلوب
+            document.querySelectorAll(`.lang-content[id$="-${lang}"]`).forEach(content => {
+                content.classList.add('active');
+                content.style.display = 'block';
+            });
+
+            // تحديث اتجاه الصفحة
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = 'en';
+            }
+
+            // تحديث أزرار الـ CTA في الهيرو
+            document.getElementById('btn-consult-ar').style.display = lang === 'ar' ? 'inline-block' : 'none';
+            document.getElementById('btn-consult-en').style.display = lang === 'en' ? 'inline-block' : 'none';
+            document.getElementById('btn-products-ar').style.display = lang === 'ar' ? 'inline-block' : 'none';
+            document.getElementById('btn-products-en').style.display = lang === 'en' ? 'inline-block' : 'none';
+            
+            // تحديث أزرار الدعم الفني
+            document.getElementById('support-btn-ar').style.display = lang === 'ar' ? 'inline-block' : 'none';
+            document.getElementById('support-btn-en').style.display = lang === 'en' ? 'inline-block' : 'none';
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.15)';
+                header.style.background = 'rgba(255, 255, 255, 0.99)';
+            } else {
+                header.style.boxShadow = 'var(--shadow)';
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // تهيئة اللغة العربية كافتراضية
+            document.querySelectorAll('.lang-content[id$="-ar"]').forEach(content => {
+                content.classList.add('active');
+                content.style.display = 'block';
+            });
+            document.querySelector('.lang-btn[onclick="switchLanguage(\'ar\')"]').classList.add('active');
+            document.documentElement.dir = 'rtl';
+            document.documentElement.lang = 'ar';
+
+            // إظهار أزرار اللغة العربية
+            document.getElementById('btn-consult-ar').style.display = 'inline-block';
+            document.getElementById('btn-products-ar').style.display = 'inline-block';
+            document.getElementById('support-btn-ar').style.display = 'inline-block';
+        });
+    </script>
+</body>
+</html>
